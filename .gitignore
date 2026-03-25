@@ -1,0 +1,45 @@
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python (if used later)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# Node (if used later)
+node_modules/
+dist/
+build/
+.next/
+.turbo/
+*.log
+npm-debug.log*
+
+# Database / local data
+*.sqlite
+*.sqlite3
+*.db
+
+# Misc
+.learnings/*
+!.learnings/.gitkeep
+VE-CONTEXT.txt
+scaffold-template.txt
